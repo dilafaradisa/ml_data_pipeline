@@ -1,0 +1,231 @@
+{
+    "person_in_charge": "disa",
+    "checking_date": "12/06/2026",
+    "column_info": {
+        "car_sales": {
+            "count": 18,
+            "columns": [
+                "id_sales",
+                "year",
+                "brand_car",
+                "model",
+                "trim",
+                "body",
+                "transmission",
+                "vin",
+                "state",
+                "condition",
+                "odometer",
+                "color",
+                "interior",
+                "seller",
+                "mmr",
+                "sellingprice",
+                "saledate",
+                "created_at"
+            ]
+        },
+        "brand_car": {
+            "count": 2,
+            "columns": [
+                "brand_car_id",
+                "brand_name"
+            ]
+        },
+        "regions": {
+            "count": 3,
+            "columns": [
+                "id_state",
+                "code",
+                "name"
+            ]
+        }
+    },
+    "data_size": {
+        "car_sales": 0,
+        "brand_car": 51,
+        "regions": 68
+    },
+    "data_type": {
+        "car_sales": {
+            "id_sales": "object",
+            "year": "object",
+            "brand_car": "object",
+            "model": "object",
+            "trim": "object",
+            "body": "object",
+            "transmission": "object",
+            "vin": "object",
+            "state": "object",
+            "condition": "object",
+            "odometer": "object",
+            "color": "object",
+            "interior": "object",
+            "seller": "object",
+            "mmr": "object",
+            "sellingprice": "object",
+            "saledate": "object",
+            "created_at": "object"
+        },
+        "brand_car": {
+            "brand_car_id": "object",
+            "brand_name": "object"
+        },
+        "regions": {
+            "id_state": "int64",
+            "code": "object",
+            "name": "object"
+        }
+    },
+    "missing_value": {
+        "car_sales": {
+            "id_sales": "0",
+            "year": "0",
+            "brand_car": "0",
+            "model": "0",
+            "trim": "0",
+            "body": "0",
+            "transmission": "0",
+            "vin": "0",
+            "state": "0",
+            "condition": "0",
+            "odometer": "0",
+            "color": "0",
+            "interior": "0",
+            "seller": "0",
+            "mmr": "0",
+            "sellingprice": "0",
+            "saledate": "0",
+            "created_at": "0"
+        },
+        "brand_car": {
+            "brand_car_id": "0",
+            "brand_name": "0"
+        },
+        "regions": {
+            "id_state": "0",
+            "code": "0",
+            "name": "0"
+        }
+    },
+    "unique_value": {
+        "car_sales": {
+            "id_sales": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "year": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "brand_car": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "model": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "trim": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "body": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "transmission": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "vin": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "state": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "condition": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "odometer": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "color": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "interior": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "seller": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "mmr": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "sellingprice": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "saledate": {
+                "unique_count": 0,
+                "sample": []
+            },
+            "created_at": {
+                "unique_count": 0,
+                "sample": []
+            }
+        },
+        "brand_car": {
+            "brand_car_id": {
+                "unique_count": 51,
+                "sample": [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            },
+            "brand_name": {
+                "unique_count": 51,
+                "sample": [
+                    "Acura",
+                    "Audi",
+                    "Bentley"
+                ]
+            }
+        },
+        "regions": {
+            "id_state": {
+                "unique_count": 68,
+                "sample": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "code": {
+                "unique_count": 68,
+                "sample": [
+                    "al",
+                    "ak",
+                    "az"
+                ]
+            },
+            "name": {
+                "unique_count": 68,
+                "sample": [
+                    "Alabama",
+                    "Alaska",
+                    "Arizona"
+                ]
+            }
+        }
+    }
+}

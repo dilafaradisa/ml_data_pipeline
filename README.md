@@ -2,7 +2,7 @@
 
 ## Requirement Gathering
 ### Business Background
-PacCar is a growing automotive business operating multiple car sales branches across Indonesia. The management team wants to perform data-driven analysis and build a machine learning model to predict car selling prices. However, the data is scattered across multiple sources in different formats and systems, making it difficult and time consuming for the team to access, consolidate, and analyze the data manually.
+PacCar is a growing automotive company operating multiple car sales branches worldwide. The company aims to leverage data for business analysis and car price prediction. However, the data is spread across different sources and formats, which requires additional effort to consolidate and prepare before it can be used effectively for analysis and machine learning.
 
 ### Problem Statement
 |  | Problem | Impact |
@@ -10,7 +10,7 @@ PacCar is a growing automotive business operating multiple car sales branches ac
 | 1 | Data scattered across multiple sources (PostgreSQL, Google Sheets, API) with no central repository | Team must manually merge data from multiple tools to get complete analysis |
 | 2 | No automated data pipeline; all consolidation done manually | High risk of human error, slow reporting cycle, wasted analyst time |
 | 3 | Raw data contains inconsistencies, nulls, unknown values, and duplicate records | Unreliable reports and incorrect business decisions |
-| 4 | Car price is set manually based on sales team intuition | Inconsistent pricing and potential loss of profit margin |
+| 4 | Car pricing is currently determined without the support of a predictive model, relying mainly on the sales team's experience and intuition | Inconsistent pricing and potential loss of profit margin |
 | 5 | No logging and error handling process for pipeline failures | Missing data in reports and difficult troubleshooting |
 
 ### Proposed Solutions
@@ -28,10 +28,10 @@ PacCar is a growing automotive business operating multiple car sales branches ac
 - **Google Sheets** : brand_car
 - **REST API** : us_states (state code to state ID mapping)
 ### Sink
-- **staging** : Raw data from all source systems is loaded into the staging database without any modifications.
+- **staging** : Raw data from all source systems is loaded into the staging database.
 - **warehouse** : Data from the staging layer is then transformed based on business requirements.
 ### Model Storage
-MinIO (S3-compatible object storage) is used to store the trained machine learning model and preprocessing artifacts (encoder, scaler).
+MinIO (S3-compatible object storage) is used to store the trained machine learning model.
 ---
 ## Tech Stack
 | Category | Tool | Purpose |

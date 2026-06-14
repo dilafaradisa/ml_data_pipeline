@@ -26,7 +26,7 @@ PacCar is a growing automotive company operating multiple car sales branches wor
 ### Source Systems
 - **PostgreSQL** : car_sales
 - **Google Sheets** : brand_car
-- **REST API** : us_states (state code to state ID mapping)
+- **API** : us_states
 ### Sink
 - **staging** : Raw data from all source systems is loaded into the staging database.
 - **warehouse** : Data from the staging layer is then transformed based on business requirements.

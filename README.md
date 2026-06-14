@@ -24,14 +24,15 @@ PacCar is a growing automotive company operating multiple car sales branches wor
 ---
 ## Data Sources & Sink
 ### Source Systems
-- **PostgreSQL** : car_sales
-- **Google Sheets** : brand_car
-- **API** : us_states
+- PostgreSQL : car_sales
+- Google Sheets : brand_car
+- API : us_states
 ### Sink
-- **staging** : Raw data from all source systems is loaded into the staging database.
-- **warehouse** : Data from the staging layer is then transformed based on business requirements.
+- staging : Raw data from all source systems is loaded into the staging database.
+- warehouse : Data from the staging layer is then transformed based on business requirements.
 ### Model Storage
-MinIO (S3-compatible object storage) is used to store the trained machine learning model.
+
+- MinIO (S3-compatible object storage) is used to store the trained machine learning model.
 ---
 ## Tech Stack
 | Category | Tool | Purpose |
@@ -52,13 +53,13 @@ MinIO (S3-compatible object storage) is used to store the trained machine learni
 4. **Extract from API** : Fetch US states mapping data
 5. **Generate Data Profiling Report** : Generate profiling report such as identifying null values
 6. **Load to Staging** : Insert extracted records into staging schema
-7. **Transform** : Clean and map data based on business requirements — drop invalid state/brand, drop null condition/mmr/odometer, replace unknown color/transmission/interior, map brand_car_id and id_state
+7. **Transform** : Clean and map data based on business requirements such as drop invalid state or brand, drop null condition or mmr or odometer, map brand_car_id and id_state
 8. **Load to Warehouse** : Insert transformed data into warehouse database
-9. **Extract from Warehouse** : Read clean data incrementally for modelling
+9. **Extract from Warehouse** : Read clean data for modelling
 10. **Preprocessing** : Encode categorical features, scale numerical features, split train/test
 11. **Modelling** : Train Linear Regression model and evaluate using RMSE, MAE, and R²
-12. **Load to MinIO** : Save trained model bundle (model, encoder, scaler) to MinIO
-13. **Error Handling** : If a failure occurs at any step, log the error to the ETL log database
+12. **Load to MinIO** : Save trained model to MinIO
+13. **Error Handling** : If a failure occurs at any step, log the error to the log database
 ---
 ## Output
 ![chart](img/act_pred.png)

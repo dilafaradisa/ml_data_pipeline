@@ -12,26 +12,26 @@ def check_missing_values(df):
     return missing_values
 
 
-def check_unique_values(df):
-    unique_values = {}
+# def check_unique_values(df):
+    # unique_values = {}
 
-    for col in df.columns:
+    # for col in df.columns:
 
-        unique_count = df[col].nunique()
+    #     unique_count = df[col].nunique()
 
-        unique_data = df[col].drop_duplicates()
+    #     unique_data = df[col].drop_duplicates()
 
-        sample_values = []
+    #     sample_values = []
 
-        for value in unique_data[:3]:
-            sample_values.append(value)
+    #     for value in unique_data[:3]:
+    #         sample_values.append(value)
 
-        unique_values[col] = {
-            "unique_count": int(unique_count),
-            "sample": sample_values
-        }
+    #     unique_values[col] = {
+    #         "unique_count": int(unique_count),
+    #         "sample": sample_values
+    #     }
 
-    return unique_values
+    # return unique_values
 
 
 def generate_profiling_report(dataframes):
@@ -70,7 +70,7 @@ def generate_profiling_report(dataframes):
         "column_info": column_info,
         "data_size": data_size,
         "data_type": data_types,
-        "missing_value": missing_values,
+        "missing_value": missing_values
         # "unique_value": unique_values
     }
 

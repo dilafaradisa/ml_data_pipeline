@@ -8,7 +8,7 @@ PacCar is a growing automotive company operating multiple car sales branches wor
 |  | Problem | Impact |
 |---|---|---|
 | 1 | Data scattered across multiple sources (PostgreSQL, Google Sheets, API) with no central repository | Team must manually merge data from multiple tools to get complete analysis |
-| 2 | No automated data pipeline; all consolidation done manually | High risk of human error, slow reporting cycle, wasted analyst time |
+| 2 | No automated data pipeline | High risk of human error, slow reporting cycle, wasted analyst time |
 | 3 | Raw data contains inconsistencies, nulls, unknown values, and duplicate records | Unreliable reports and incorrect business decisions |
 | 4 | Car pricing is currently determined without the support of a predictive model, relying mainly on the sales team's experience and intuition | Inconsistent pricing and potential loss of profit margin |
 | 5 | No logging and error handling process for pipeline failures | Missing data in reports and difficult troubleshooting |
